@@ -8,6 +8,402 @@
         <link>https://workrave.org/</link>
 
         <item>
+            <title>Workrave 1.11.6</title>
+            <description><![CDATA[
+Workrave 1.11.6 adds a Windows taskbar timer applet and fixes duplicate
+commands from GNOME Shell menu switches.
+
+
+- New features and improvements:
+  - Added a timer applet for the Windows 10/11 taskbar
+- Bug fixes:
+  - Fixed GNOME Shell menu switches sending duplicate commands when their state was updated
+  - Crash reports are now uploaded over HTTPS]]></description>
+            <link>https://workrave.org</link>
+            <sparkle:version>1.11.6</sparkle:version>
+            <sparkle:channel>stable</sparkle:channel>
+            <pubDate>Sun, 29 Nov 2026 04:40:52 +0100</pubDate><enclosure os="windows" url="https://github.com/rcaelers/workrave/releases/download/v1_11_6/workrave-windows-1.11.6.exe" sparkle:installerArguments="/SILENT /SP- /NOICONS" sparkle:edSignature="8UO1QxjaBPKlNBEn+YCGTbCp7RD3gR9iQQJ5hgKpTjyb7RH5VedeNdfRLT4c+0KmuyyDKACbtXWDX+rVEaLVBw==" length="59024584" type="application/octet-stream" />
+        </item>
+
+
+        <item>
+            <title>Workrave 1.11.5-31</title>
+            <description><![CDATA[
+Workrave 1.11.6 adds a Windows taskbar timer applet and fixes duplicate
+commands from GNOME Shell menu switches.
+
+
+- New features and improvements:
+  - Added a timer applet for the Windows 10/11 taskbar
+- Bug fixes:
+  - Fixed GNOME Shell menu switches sending duplicate commands when their state was updated
+  - Crash reports are now uploaded over HTTPS
+
+commit 990025c8de37aab247543c1165f5fb9760e1a695
+Author: Rob Caelers
+Date: 2026-11-29T12:31:01+01:00
+
+chore(release): update version to 1.11.6 and add release notes
+
+commit 0e6f455ddca7a4a54ea861991c9cdcc6adbf3948
+Author: Rob Caelers
+Date: 2026-11-29T12:28:33+01:00
+
+fix: Use https for crash dump uploads
+]]></description>
+            <link>https://workrave.org</link>
+            <sparkle:version>1.11.5-31</sparkle:version>
+            <sparkle:channel>dev</sparkle:channel>
+            <pubDate>Sun, 29 Nov 2026 12:31:29 +0100</pubDate>
+            <enclosure os="windows" url="https://snapshots.workrave.org/snapshots/v1.11/20261129-v1_11_5-31-g990025c8de/workrave-windows-v1_11_5-31-g990025c8de-20261129.exe" sparkle:installerArguments="/SILENT /SP- /NOICONS" sparkle:edSignature="HMlioHpUokDrPcCl5hSyuto9Kg/yOeGvezH139el9IA/39FZgtAFXSProoVnHxun3pkVFiz7OA9PrA/G2c78BA==" length="58857215" type="application/octet-stream" />
+        </item>
+
+
+        <item>
+            <title>Workrave 1.11.5-29</title>
+            <description><![CDATA[
+Workrave 1.11.5 adds quiet micro-breaks, Windows power options during breaks,
+and GNOME Shell 51 support. It also improves tray menus and window visibility,
+and fixes problems with reading-mode timers, language selection, and sound preferences.
+
+
+- New features and improvements:
+  - Added a "Break in quiet-mode" option for micro-breaks, so their timer can keep
+    running without automatic break reminders while rest-break reminders remain enabled
+    (#743, Pedro Rolo)
+  - Added support for GNOME Shell 51
+  - Added an option to hide the status window from the taskbar and window switcher
+    on Windows and Linux/X11. This option is enabled by default (#701, #747)
+  - Added shutdown, sleep, and hibernate options to the rest-break window on Windows (#735)
+  - The Windows installer now supports `/NOLAUNCH` to skip starting Workrave after installation
+- Bug fixes:
+  - Fixed reading-mode timers staying paused after leaving suspended mode (#724, #727, #739)
+  - Fixed empty tray menus on Linux, including when using i3 with Polybar (#750)
+  - Fixed the GNOME Shell menu not appearing after choosing "Open Workrave" (#750)
+  - Fixed switches in the GNOME Shell menu not applying changes when dragged
+  - Fixed Workrave ignoring the system language when no language was selected in preferences
+  - Fixed crashes in Linux panel applets when Workrave's settings could not be found
+  - The Linux indicator applet now respects the automatic-start setting
+  - Fixed registry permission errors when installing Workrave for the current Windows user (#749)
+  - Fixed blocking break windows appearing in the taskbar and window switcher on
+    Windows and Linux/X11 (#747)
+  - Fixed the preferences window opening when dismissing the Windows tray menu (#720)
+  - The Windows tray menu now follows the selected light or dark appearance (#715)
+  - Fixed the selected sound theme being shown incorrectly when reopening sound preferences (#702)
+
+commit b5ddd998545f61fbe91dd9758442d95e2d142662
+Author: Rob Caelers
+Date: 2026-11-22T12:58:43+01:00
+
+fix: Update pkg_check_modules for Xfce 4 to include libxfce4ui-2
+]]></description>
+            <link>https://workrave.org</link>
+            <sparkle:version>1.11.5-29</sparkle:version>
+            <sparkle:channel>dev</sparkle:channel>
+            <pubDate>Sun, 22 Nov 2026 04:36:35 +0100</pubDate>
+            <enclosure os="windows" url="https://snapshots.workrave.org/snapshots/v1.11/20261122-v1_11_5-29-gb5ddd99854/workrave-windows-v1_11_5-29-gb5ddd99854-20261122.exe" sparkle:installerArguments="/SILENT /SP- /NOICONS" sparkle:edSignature="hVFTySHNzW3SNJHP246Re5N9JMDeVCw7UnUWtpFI0/fa2ShWDws62FCUCeF2IP2dBJajhZg6RFMYbmZFkaErDA==" length="58911537" type="application/octet-stream" />
+        </item>
+
+
+        <item>
+            <title>Workrave 1.11.5-28</title>
+            <description><![CDATA[
+Workrave 1.11.5 adds quiet micro-breaks, Windows power options during breaks,
+and GNOME Shell 51 support. It also improves tray menus and window visibility,
+and fixes problems with reading-mode timers, language selection, and sound preferences.
+
+
+- New features and improvements:
+  - Added a "Break in quiet-mode" option for micro-breaks, so their timer can keep
+    running without automatic break reminders while rest-break reminders remain enabled
+    (#743, Pedro Rolo)
+  - Added support for GNOME Shell 51
+  - Added an option to hide the status window from the taskbar and window switcher
+    on Windows and Linux/X11. This option is enabled by default (#701, #747)
+  - Added shutdown, sleep, and hibernate options to the rest-break window on Windows (#735)
+  - The Windows installer now supports `/NOLAUNCH` to skip starting Workrave after installation
+- Bug fixes:
+  - Fixed reading-mode timers staying paused after leaving suspended mode (#724, #727, #739)
+  - Fixed empty tray menus on Linux, including when using i3 with Polybar (#750)
+  - Fixed the GNOME Shell menu not appearing after choosing "Open Workrave" (#750)
+  - Fixed switches in the GNOME Shell menu not applying changes when dragged
+  - Fixed Workrave ignoring the system language when no language was selected in preferences
+  - Fixed crashes in Linux panel applets when Workrave's settings could not be found
+  - The Linux indicator applet now respects the automatic-start setting
+  - Fixed registry permission errors when installing Workrave for the current Windows user (#749)
+  - Fixed blocking break windows appearing in the taskbar and window switcher on
+    Windows and Linux/X11 (#747)
+  - Fixed the preferences window opening when dismissing the Windows tray menu (#720)
+  - The Windows tray menu now follows the selected light or dark appearance (#715)
+  - Fixed the selected sound theme being shown incorrectly when reopening sound preferences (#702)
+
+commit 54597900cd44181e1bbdbe29869b094b4a49b5b9
+Author: Rob Caelers
+Date: 2026-11-21T22:01:47+01:00
+
+fix(tests): update test command and improve error handling in menu tests
+
+commit ad92f98eac30b3e9c98e9f1bdcc9083c4084cdd8
+Author: Rob Caelers
+Date: 2026-11-18T22:24:35+01:00
+
+chore(updater): update unfold
+
+commit 5c731601009e3380374a436e3a48cdfa33080430
+Author: Rob Caelers
+Date: 2026-11-18T23:39:04+01:00
+
+fix(qt): initialize Windows applet preferences from settings
+
+Use GUIConfig defaults when applet enablement or cycle time has no stored value, and set the initial sensitivity of the applet controls.
+
+commit efe53a5b7cc3060f4776f6b39cb2c2ad0a90c012
+Author: Rob Caelers
+Date: 2026-11-18T20:47:53+01:00
+
+fix(gtk): keep the restored main window within the work area
+
+(cherry picked from commit 440b466878a7faf264d0ac638b4f4033b96b1324)
+
+commit 025cf04d3ef7fc65b3819f7a0c1400aaa54be4b6
+Author: Rob Caelers
+Date: 2026-11-14T18:20:28+01:00
+
+fix(msys2): retain and normalize the toolchain root
+
+(cherry picked from commit 15e317081ce5d31b4f020b4fd5cd449b220e2c28)
+
+commit 8cee064299d4ae5f9c8073189bed81a675840793
+Author: Rob Caelers
+Date: 2026-11-14T18:20:28+01:00
+
+feat(windows): add configurable taskbar timer applet
+
+Use the existing GTK and Qt Widgets Applet panels for enablement, grouping, cycle time and timer visibility. Preserve the native taskbar renderer, placement and resource tests.
+
+(cherry picked from commit 78e6dd555bdac3523737876000909e2a097f3058)
+
+commit 2f17e12fe75cb656bb36497fef7f7c01298f2c5e
+Author: Rob Caelers
+Date: 2026-10-28T14:26:55+01:00
+
+fix: prevent duplicate toggle commands in WorkraveButton
+]]></description>
+            <link>https://workrave.org</link>
+            <sparkle:version>1.11.5-28</sparkle:version>
+            <sparkle:channel>dev</sparkle:channel>
+            <pubDate>Sat, 21 Nov 2026 10:02:11 +0100</pubDate>
+            <enclosure os="windows" url="https://snapshots.workrave.org/snapshots/v1.11/20261121-v1_11_5-28-g54597900cd/workrave-windows-v1_11_5-28-g54597900cd-20261121.exe" sparkle:installerArguments="/SILENT /SP- /NOICONS" sparkle:edSignature="v6SHNbHlm43riRLfsVUZhITvUGCGqNQDF6BWtrMiLFh+GzJEnj0SH8maxRQHk6q71EFjDxhsNRndOp0CSpPUBw==" length="58911725" type="application/octet-stream" />
+        </item>
+
+
+        <item>
+            <title>Workrave 1.11.5-21</title>
+            <description><![CDATA[
+Workrave 1.11.5 adds quiet micro-breaks, Windows power options during breaks,
+and GNOME Shell 51 support. It also improves tray menus and window visibility,
+and fixes problems with reading-mode timers, language selection, and sound preferences.
+
+
+- New features and improvements:
+  - Added a "Break in quiet-mode" option for micro-breaks, so their timer can keep
+    running without automatic break reminders while rest-break reminders remain enabled
+    (#743, Pedro Rolo)
+  - Added support for GNOME Shell 51
+  - Added an option to hide the status window from the taskbar and window switcher
+    on Windows and Linux/X11. This option is enabled by default (#701, #747)
+  - Added shutdown, sleep, and hibernate options to the rest-break window on Windows (#735)
+  - The Windows installer now supports `/NOLAUNCH` to skip starting Workrave after installation
+- Bug fixes:
+  - Fixed reading-mode timers staying paused after leaving suspended mode (#724, #727, #739)
+  - Fixed empty tray menus on Linux, including when using i3 with Polybar (#750)
+  - Fixed the GNOME Shell menu not appearing after choosing "Open Workrave" (#750)
+  - Fixed switches in the GNOME Shell menu not applying changes when dragged
+  - Fixed Workrave ignoring the system language when no language was selected in preferences
+  - Fixed crashes in Linux panel applets when Workrave's settings could not be found
+  - The Linux indicator applet now respects the automatic-start setting
+  - Fixed registry permission errors when installing Workrave for the current Windows user (#749)
+  - Fixed blocking break windows appearing in the taskbar and window switcher on
+    Windows and Linux/X11 (#747)
+  - Fixed the preferences window opening when dismissing the Windows tray menu (#720)
+  - The Windows tray menu now follows the selected light or dark appearance (#715)
+  - Fixed the selected sound theme being shown incorrectly when reopening sound preferences (#702)
+
+commit 59050660c648b6327c17b24f7c18fb405bf3126f
+Author: Rob Caelers
+Date: 2026-10-18T14:16:35+02:00
+
+fix: resolve memory leaks
+
+commit 3ad599bbdbb5bda8688fe3928c45c1a58b260379
+Author: Rob Caelers
+Date: 2026-10-18T12:50:10+02:00
+
+fix: resolve heap-use-after-free
+]]></description>
+            <link>https://workrave.org</link>
+            <sparkle:version>1.11.5-21</sparkle:version>
+            <sparkle:channel>dev</sparkle:channel>
+            <pubDate>Sun, 18 Oct 2026 04:28:36 +0200</pubDate>
+            <enclosure os="windows" url="https://snapshots.workrave.org/snapshots/v1.11/20261018-v1_11_5-21-g59050660c6/workrave-windows-v1_11_5-21-g59050660c6-20261018.exe" sparkle:installerArguments="/SILENT /SP- /NOICONS" sparkle:edSignature="w9/P9xwjau398/w1gyLxftaGm2FReNagkyvmV+1QSNdRqf3/lVwFo6mjXqDIOrQrb33uUR5RXmlk4PGFEnF5Cw==" length="58674869" type="application/octet-stream" />
+        </item>
+
+
+        <item>
+            <title>Workrave 1.11.5-19</title>
+            <description><![CDATA[
+Workrave 1.11.5 adds quiet micro-breaks, Windows power options during breaks,
+and GNOME Shell 51 support. It also improves tray menus and window visibility,
+and fixes problems with reading-mode timers, language selection, and sound preferences.
+
+
+- New features and improvements:
+  - Added a "Break in quiet-mode" option for micro-breaks, so their timer can keep
+    running without automatic break reminders while rest-break reminders remain enabled
+    (#743, Pedro Rolo)
+  - Added support for GNOME Shell 51
+  - Added an option to hide the status window from the taskbar and window switcher
+    on Windows and Linux/X11. This option is enabled by default (#701, #747)
+  - Added shutdown, sleep, and hibernate options to the rest-break window on Windows (#735)
+  - The Windows installer now supports `/NOLAUNCH` to skip starting Workrave after installation
+- Bug fixes:
+  - Fixed reading-mode timers staying paused after leaving suspended mode (#724, #727, #739)
+  - Fixed empty tray menus on Linux, including when using i3 with Polybar (#750)
+  - Fixed the GNOME Shell menu not appearing after choosing "Open Workrave" (#750)
+  - Fixed switches in the GNOME Shell menu not applying changes when dragged
+  - Fixed Workrave ignoring the system language when no language was selected in preferences
+  - Fixed crashes in Linux panel applets when Workrave's settings could not be found
+  - The Linux indicator applet now respects the automatic-start setting
+  - Fixed registry permission errors when installing Workrave for the current Windows user (#749)
+  - Fixed blocking break windows appearing in the taskbar and window switcher on
+    Windows and Linux/X11 (#747)
+  - Fixed the preferences window opening when dismissing the Windows tray menu (#720)
+  - The Windows tray menu now follows the selected light or dark appearance (#715)
+  - Fixed the selected sound theme being shown incorrectly when reopening sound preferences (#702)
+
+commit e14442f0ebea8197dfe41adaa9ecb0f4474ee6ed
+Author: Rob Caelers
+Date: 2026-10-14T21:14:39+02:00
+
+fix: remove Platform.cc from POTFILES.in
+
+commit 1d72a09de7ac3e6176796a270942de21c4c0055e
+Author: Rob Caelers
+Date: 2026-10-14T20:58:56+02:00
+
+fix: conditionally include harpoon headers for Windows platform
+
+commit e12ceeaf1ba6bc37281c2bb65208557796415d1f
+Author: Rob Caelers
+Date: 2026-10-14T20:58:24+02:00
+
+fix: update target_code_coverage to use AUTO for workrave-libs-utils
+
+commit c5ea6d2e520cbc3373cb7682469f0d51f710e575
+Author: Rob Caelers
+Date: 2026-10-14T20:58:12+02:00
+
+fix: update target_code_coverage to use AUTO for workrave-libs-updater
+
+commit 6b29e4da7bbb3d6f089738a5a69ae4d497fd28bd
+Author: Rob Caelers
+Date: 2026-10-14T20:58:05+02:00
+
+fix: enhance CMake configuration for unfold and cmark integration
+
+commit c310412ef6a79de8fac36b5fc3cabbbcc9dd3415
+Author: Rob Caelers
+Date: 2026-10-14T20:57:52+02:00
+
+fix: add BuildTools MSBuild paths for improved compatibility on Windows
+
+commit e057d4efb39f0381eb97e77fbadf2c5f0e7988fc
+Author: Rob Caelers
+Date: 2026-10-14T20:57:42+02:00
+
+fix: include pattern_formatter and cfg/env headers unconditionally for consistency
+
+commit f4eeb817b7a8b6caec760740d4860561d044b92c
+Author: Rob Caelers
+Date: 2026-10-14T20:57:32+02:00
+
+fix: improve readability of errorHandler by adding braces for return statement
+
+commit 92d740a96040308ec9f36341c02f42e4cd5e8062
+Author: Rob Caelers
+Date: 2026-10-14T20:57:22+02:00
+
+fix: initialize Drawable root to avoid potential undefined behavior
+
+commit 306285605750e5669628cc660100ae2ab31065b5
+Author: Rob Caelers
+Date: 2026-10-14T20:57:14+02:00
+
+fix: reorder includes for improved clarity in AssetPath.cc
+
+commit 17083a8402b9399013a626c04adbf3aff2ffe563
+Author: Rob Caelers
+Date: 2026-10-14T20:56:58+02:00
+
+fix: reorder includes for improved clarity in Diagnostics.cc
+
+commit 106f7e1d34977b0f24ae99820a5efcd22f99b21d
+Author: Rob Caelers
+Date: 2026-10-14T20:56:49+02:00
+
+fix: reorder includes for improved clarity in Logging.cc
+
+commit ca2bc10a8fddee368ea5361223242665120ca282
+Author: Rob Caelers
+Date: 2026-10-14T20:56:38+02:00
+
+fix: standardize application directory names across platforms
+
+commit 76d2c4ffb6f799272a62a3770ec3f78a5e8a4012
+Author: Rob Caelers
+Date: 2026-10-14T20:56:09+02:00
+
+fix: improve X11 display handling and null checks in Platform-unix.cc
+
+commit 3113f7ffc0ac0b2c84e6e95f3206e1f00f6a8acf
+Author: Rob Caelers
+Date: 2026-10-14T20:55:57+02:00
+
+feat: add autostart functionality for Windows platform
+
+commit 8c07ab251e7fac2497a453a8c021ea3c8744bf06
+Author: Rob Caelers
+Date: 2026-10-14T20:54:38+02:00
+
+fix: remove Platform.cc source file and related condition for non-Unix platforms
+
+commit b8b71ff8adf4d20271d5fdfabcf22c69e03cd35e
+Author: Rob Caelers
+Date: 2026-10-14T20:54:15+02:00
+
+fix: add missing includes for cstdint and chrono in TimeSource
+
+commit e9d94763947760d162455806d845ead1ad15812f
+Author: Rob Caelers
+Date: 2026-10-14T20:53:58+02:00
+
+fix: enhance DNS retry logic in signing script
+
+commit 60fb9fd6c7bf0c53b734ab4ded26d55fd09d7e8d
+Author: Rob Caelers
+Date: 2026-10-14T19:25:42+02:00
+
+fix: improve directory listing and permissions handling in scripts
+]]></description>
+            <link>https://workrave.org</link>
+            <sparkle:version>1.11.5-19</sparkle:version>
+            <sparkle:channel>dev</sparkle:channel>
+            <pubDate>Wed, 14 Oct 2026 09:14:59 +0200</pubDate>
+            <enclosure os="windows" url="https://snapshots.workrave.org/snapshots/v1.11/20261014-v1_11_5-19-ge14442f0eb/workrave-windows-v1_11_5-19-ge14442f0eb-20261014.exe" sparkle:installerArguments="/SILENT /SP- /NOICONS" sparkle:edSignature="KGcXRbaNIfjtHWBgMkjAgi3ElAVI8/HAtNHnA4vV/oLUftNZBOhI2gor1iD+NBt1OuBTm6rwx74al0QWW2veBQ==" length="58669235" type="application/octet-stream" />
+        </item>
+
+
+        <item>
             <title>Workrave 1.11.5</title>
             <description><![CDATA[
 Workrave 1.11.5 adds quiet micro-breaks, Windows power options during breaks,
